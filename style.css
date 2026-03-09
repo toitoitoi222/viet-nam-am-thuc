@@ -1,0 +1,57 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+/* HEADER */
+
+.banner{
+background:#3aa6c9;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.slogan{
+background:#a8d0db;
+text-align:center;
+padding:10px;
+}
+
+
+/* CONTENT */
+
+.content{
+width:900px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+padding:20px;
+}
+
+.food{
+width:30%;
+background:white;
+padding:10px;
+text-align:center;
+box-shadow:0 0 5px gray;
+}
+
+.food img{
+width:100%;
+height:180px;
+}
+
+h3{
+color:darkblue;
+}
+
+/* FOOTER */
+
+.footer{
+background:#e74c3c;
+color:white;
+text-align:center;
+padding:10px;
+}
